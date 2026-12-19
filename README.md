@@ -1,4 +1,5 @@
 CS 255 – System Analysis and Design Portfolio
+Author: Sheron Morris
 
 DriverPass Project
 
@@ -12,11 +13,11 @@ I believe I did particularly well in translating the client's business needs int
 
 3. If you could choose one part of your work on these documents to revise, what would you pick? How would you improve it?
 
-If I could revise one part of my work, I would focus on improving the UML diagrams. Although the diagrams represent the system's functionality, I would spend more time refining the relationships between actors, use cases, and system components. I would also include additional alternative scenarios and exception-handling processes to demonstrate how the system should respond when something does not work as expected.
+If I could revise one part of my work, I would focus on improving the UML diagrams. Although the diagrams represent the system's functionality, I would spend more time refining the relationships between actors, use cases, and system components. I would also add alternative scenarios and exception-handling processes to show how the system should respond when something doesn't work as expected.
 
 4. How did you interpret the user's needs and implement them into your system design? Why is it so important to consider the user's needs when designing?
 
-I reviewed the DriverPass interview transcript to identify the client's expectations, business processes, and system requirements. I then translated those requirements into functional and nonfunctional requirements and incorporated them into the system design. For example, I included reservation management, online practice tests, user account management, and role-based access based on the needs of the different users.
+I reviewed the DriverPass interview transcript to identify the client's expectations, business processes, and system requirements. I then translated those requirements into functional and nonfunctional requirements and incorporated them into the system design. For example, I included reservation management, online practice tests, user account management, and role-based access based on different user needs.
 
 Considering the user's needs is important because a system can be technically sound but still fail to meet its intended purpose. Understanding the user's expectations helps reduce unnecessary development, minimize rework, and ensure that the final system supports the business objectives.
 
@@ -27,7 +28,5 @@ My approach to designing software begins with understanding the business problem
 In future projects, I would continue using stakeholder interviews, requirements analysis, use case diagrams, activity diagrams, sequence diagrams, and class diagrams. I would also incorporate requirements traceability, iterative design reviews, and stakeholder feedback throughout the system development life cycle. These techniques would help ensure that the system remains aligned with business requirements while addressing security, performance, usability, and future scalability.
 
 Portfolio Artifacts
-
-Project One – DriverPass Business Requirements Document
-
-Project Two – DriverPass System Design Document
+-  Project One – DriverPass Business Requirements Document
+-  Project Two – DriverPass System Design Document
